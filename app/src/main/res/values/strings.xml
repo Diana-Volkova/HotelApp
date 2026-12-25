@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">Hotel calc</string>
+    <string name="hotel_calculator_title">Калькулятор гостиницы</string>
+
+    <!-- Входные данные -->
+    <string name="hotel_rooms_count">Количество номеров</string>
+    <string name="hotel_rooms_value">%1$d</string>
+    <string name="hotel_daily_rate">Цена за сутки, ₽</string>
+    <string name="hotel_occupancy">Загрузка</string>
+    <string name="hotel_occupancy_percent">%1$d%%</string>
+
+    <!-- Расходы -->
+    <string name="hotel_expenses_title">Расходы в месяц</string>
+    <string name="hotel_staff">Персонал, ₽</string>
+    <string name="hotel_utilities">Коммунальные услуги, ₽</string>
+    <string name="hotel_other_expenses">Прочие расходы, ₽</string>
+    <string name="hotel_tax_rate">Налог, %</string>
+
+    <!-- Финансовый результат -->
+    <string name="hotel_financial_result">Финансовый результат</string>
+    <string name="hotel_revenue">Выручка</string>
+    <string name="hotel_tax">Налог</string>
+    <string name="hotel_total_expenses">Все расходы</string>
+    <string name="hotel_occupied_room_nights">Занятые номеро-сутки: %1$.1f</string>
+    <string name="hotel_operating_result">Операционный результат</string>
+
+    <!-- Кнопки -->
+    <string name="hotel_reset">Сбросить</string>
+
+</resources>
